@@ -1,0 +1,15 @@
+## Quick start
+1. **Get the helper binaries:** download them from the Releases page, or run `./build.sh` (or `build.bat`).
+2. **Copy this folder's contents to the drive** (so the drive root holds `bin`, `app`, `engine`, `models`, and the launch scripts).
+3. **Add the Ollama engine** for each OS you want, from <https://github.com/ollama/ollama/releases>:
+   | OS | Download | Put it in |
+   |---|---|---|
+   | Windows | `ollama-windows-amd64.zip` | `engine/win/` (so `ollama.exe` is directly inside) |
+   | macOS | `ollama-darwin.tgz` | `engine/mac/` |
+   | Linux | `ollama-linux-amd64.tar.zst` | `engine/linux/` |
+4. **Download the models** (internet needed once, about 10 GB): run `install-models-windows.bat`
+   or `bash install-models-unix.sh`. They download whatever `data/models.json` lists. Models are shared by all operating systems.
+5. **Launch:** `launch-windows.bat`, or `bash launch-unix.sh` on macOS/Linux.
+   Add `--web` for the browser GUI or `--full` for the full-screen interface.
+
+Operating systems block USB autorun, so launching is always one manual step.
