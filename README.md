@@ -6,8 +6,8 @@ A portable, offline AI assistant that runs from a USB drive on **Windows, macOS 
 Plug it in, launch it, and chat with a local model. It can also read (never change) files on the
 computer you plug it into and answer questions about them.
 
-> **Status:** hobby project. Developed and tested on Linux using a simulated terminal. The Windows
-> and macOS builds compile but have had limited real-hardware testing (see *Known limitations*).
+> **Status:** hobby project. Developed and tested on Linux using a simulated terminal.
+> The macOS build has been compiled but has had limited real-hardware testing (see *Known limitations*).
 
 ## Features
 - **Local models via [Ollama](https://ollama.com):** Nothing leaves the computer unless you save it and send it out
