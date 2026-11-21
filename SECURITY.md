@@ -11,4 +11,4 @@
 - Do not use Cerberus on computers you are not authorized to access.
 
 ## Reporting a problem
-Open a GitHub issue, or contact the maintainer privately for anything sensitive: [ADD CONTACT HERE].
+Open a GitHub issue, or contact the maintainer privately for anything sensitive: [chiimeras_tail@proton.me].
