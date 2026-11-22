@@ -1,6 +1,10 @@
 # Changelog
 All notable changes. Versions are listed newest first. (Pre-1.0 entries are the early iterations;
-add exact dates when you tag releases.) The in-app label shows the current version (v2.6).
+add exact dates when you tag releases.) The in-app label shows the current version (v2.6.1).
+
+## [2.6.1] - 2026-11-22
+### Added
+- Eject-on-quit: modified to work better on windows.
 
 ## [2.6.0] - 2026-11-18
 ### Added
