@@ -1,7 +1,5 @@
 # Cerberus
 
-**Current version: v2.6**
-
 A portable, offline AI assistant that runs from a USB drive on **Windows, macOS and Linux**.
 Plug it in, launch it, and chat with a local model. It can also read (never change) files on the
 computer you plug it into and answer questions about them.
