@@ -13,3 +13,9 @@
    Add `--web` for the browser GUI or `--full` for the full-screen interface.
 
 Operating systems block USB autorun, so launching is always one manual step.
+
+## Updating
+1. **Download the latest “update” zip:** go to releases and look for the latest update zip
+2. **Update your USB files:** copy and paste the files, choose “replace replace files” when prompted.
+   
+Now you are ready to go!
