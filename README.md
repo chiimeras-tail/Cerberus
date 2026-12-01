@@ -17,7 +17,10 @@ computer you plug it into and answer questions about them.
   without your passphrase.
 - **Editable model list** (`data/models.json`) and a one-command model installer (`--pull`). with the ability to replace, delete, and add models from within Cerberus
 - Chat uses your indexed files **by default** (nothing happens until you index something).
+
 ## Requirements
-- A USB drive formatted **exFAT** (32 GB is enough; about 17 GB used). A USB 3.0 USB/SSD loads models much faster.
-- 8 GB RAM minimum on the computers you plug into (the 7B model is tight at 8 GB).
-- To build from source: **Go 1.22+**
+- 8 GB RAM minimum for the 1B/3B models
+- Additional RAM for larger models
+- USB 3.0 or SSD recommended formatted **exFAT**
+- At least 32 GB storage
+- Ollama engine for the target operating system
