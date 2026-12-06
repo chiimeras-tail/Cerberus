@@ -24,3 +24,10 @@ computer you plug it into and answer questions about them.
 - USB 3.0 or SSD recommended formatted **exFAT**
 - At least 32 GB storage
 - Ollama engine for the target operating system
+
+## Credits
+- Ollama (MIT) runs the model
+- dslipak/pdf (BSD 3-Clause, Copyright The Go Authors) reads PDF text. See THIRD-PARTY-NOTICES.md
+- Built with Llama. (Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.)
+- Qwen2.5 by Alibaba Cloud.
+
