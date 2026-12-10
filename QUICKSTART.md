@@ -1,5 +1,5 @@
 ## Quick start
-1. **Get files for the USB:** download them from the Releases page, or run `./build.sh` (or `build.bat`).
+1. **Get files for the USB:** download them from the Releases page.
 2. **Copy the latest release folder's contents to the drive** (so the drive root holds `bin`, `app`, `engine`, `models`, and the launch scripts).
 3. **Add the Ollama engine** for each OS you want, from <https://github.com/ollama/ollama/releases>:
    | OS | Download | Put it in |
