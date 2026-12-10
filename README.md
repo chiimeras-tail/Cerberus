@@ -6,6 +6,8 @@ computer you plug it into and answer questions about them.
 
 ![Cerberus introduction screen](docs/images/Cerberus-introduction.png)
 
+![Cerberus introduction web screen](docs/images/Cerberus-web-intro.png)
+
 ## Features
 - **Local models via [Ollama](https://ollama.com):** Nothing leaves the computer unless you save it and send it out
 - **Five default models/modes:** Speed (`llama3.2:1b`), Standard (`llama3.2:3b`), Coding (`qwen2.5-coder:3b`),Power (`qwen2.5:7b`), and Security (the same model as “Power” but with cyber security and pen testing in mind).
