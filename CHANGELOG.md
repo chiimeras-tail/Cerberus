@@ -2,6 +2,23 @@
 All notable changes. Versions are listed newest first. (Pre-1.0 entries are the early iterations;
 add exact dates when you tag releases.) The in-app label shows the current version (v2.6.1).
 
+## [2.7.0] - 2026-12-10
+- **<ins> Save A Conversation</ins>**  
+/save in chat, "t" in the original menu, menu 15 in the full-screen view, or
+                         "Save as text" in the browser GUI. Files go to data\chats\ on the drive.
+   
+- **<ins>Switch the view:</ins>**      
+"z" in the original menu, /interface in chat, or Settings (menu 10) item 4 in the
+                         full-screen view. It switches live and remembers your choice (data\settings.json).
+                         --full / --classic still force one view for a single run.
+**note:** Switching to the full-screen view is buggy, i am working on a fix
+- **<ins>Help Menu:</ins>**               
+ lists every slash command and what it does.
+- **<ins>Finer head artwork:<ins>**
+the head now uses Braille dot characters (4 times the pixels). If your console font
+                         lacks them you will see boxes or question marks: use Windows Terminal, or start with
+                         --blockart (add it to the end of the line in launch-windows.bat) for the older art.
+
 ## [2.6.1] - 2026-11-22
 ### Added
 - Eject-on-quit: modified to work better on windows.
