@@ -14,6 +14,8 @@
 5. **Launch:** Double click `launch-windows.bat` file on windows, or `bash launch-unix.sh` on macOS/Linux.
    Add `--web` for the browser GUI or `--full` for the full-screen interface.
 
+**NOTE:** When you first start a chat with cerberus it has to load the model. This may take longer than you expect it to. After the initial loading of the model the responses will be faster. lastly, each time you change the model it has to reload the model again, so this delay will happen on the initial message to a model.
+
 Operating systems block USB autorun, so launching is always one manual step.
 
 ## Updating
