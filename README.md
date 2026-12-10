@@ -4,9 +4,11 @@ A portable, offline AI assistant that runs from a USB drive on **Windows, macOS 
 Plug it in, launch it, and chat with a local model. It can also read (never change) files, that you allow to index, on the
 computer you plug it into and answer questions about them.
 
-![Cerberus introduction screen](docs/images/Cerberus-introduction.png)
+![Cerberus introduction screen](docs/images/Cerberus-introduction.png) 
 
 ![Cerberus introduction web screen](docs/images/Cerberus-web-intro.png)
+
+![Cerberus full](docs/images/Cebrerus-full.png)
 
 ## Features
 - **Local models via [Ollama](https://ollama.com):** Nothing leaves the computer unless you save it and send it out
