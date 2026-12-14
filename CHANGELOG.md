@@ -2,6 +2,24 @@
 All notable changes. Versions are listed newest first. (Pre-1.0 entries are the early iterations;
 add exact dates when you tag releases.) The in-app label shows the current version (v2.6.1).
 
+## [2.8.0] - 2026-12-13
+### Added
+- `Cerberus-Files/` folder on the drive for everything Cerberus creates. `/folder` shows it.
+- `/export FORMAT [last] [NAME]` writes the conversation (or the last reply) as PDF, XML, TXT, Markdown, HTML or JSON. `/saveas NAME[.ext]` saves the last reply, or one of its code blocks, under any file name and type (`.pdf` and `.xml` are built properly). Files are never overwritten.
+- PDF writer built into Cerberus (no extra software): paginated, with page numbers.
+- Speed sensing: `/speed` (this computer's RAM, CPU and GPU, and which models fit), `/speed test` (measures real tokens per second per installed model, saved in `data/speed.json` for that computer), `/speed use` (switch to the recommended model). Original menu `k`, full-screen menu 16. A one-line hint about the computer appears on the full-screen welcome screen.
+- `/edit`: the AI proposes edits to its own files (persona, models, settings, browser page, readme, or any text file in the Cerberus folder, including `src/`), shows the change, and applies it only on `/edit apply`. Backups in `Cerberus-Files/backups`, `/edit undo` reverts, JSON and Go files are syntax-checked first. Engine, models and program folders cannot be edited.
+- `data/persona.txt`: standing instructions added to every model's prompt (edit it with `/edit persona ...`).
+- Original menu: `k` speed test, `e` guided AI edit, `o` show the Cerberus-Files folder. Full-screen menu: 16 Speed test, 17 Files folder (Quit is still number 12).
+- `rebuild-unix.sh` and `rebuild-windows.bat` rebuild the programs from `src/` (needs Go; the library is vendored so no internet is needed).
+### Changed
+- Chats saved with `/save`, `t`, or menu 15 now go to `Cerberus-Files/chats` (was `data/chats`).
+- Full-screen view: Up/Down arrows, PgUp/PgDn (a page at a time), Home/End scroll the chat from any focus; the mouse wheel scrolls in most terminals; a note shows when you are scrolled up. The head picture is hidden once you start chatting so the conversation gets the room. Your conversation stays on screen when you switch views.
+### Fixed
+- Switching to the full-screen view with `z` could leave the first keys stuck until Esc + Enter (a keyboard read left waiting in line mode). Keys are now read only on demand, the console input buffer is flushed on entry, and the view always starts on the chat screen.
+### Removed
+- The older block-character head art and its `--blockart` option (the flag is still accepted and ignored).
+
 ## [2.7.0] - 2026-12-10
 - **<ins> Save A Conversation</ins>**  
 /save in chat, "t" in the original menu, menu 15 in the full-screen view, or
